@@ -395,7 +395,9 @@ main>section:not(.reveal){
   padding-bottom:clamp(72px,8vw,120px);
 }
 .portrait-mark{
-  height:clamp(290px,36vw,480px);
+  aspect-ratio:3/4;
+  max-height:540px;
+  width:100%;
   background:var(--surface);
   display:grid;
   place-items:center;
@@ -411,7 +413,7 @@ main>section:not(.reveal){
   transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateZ(10px);
   box-shadow:0 24px 56px rgba(0,0,0,.8);
 }
-.portrait-mark img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
+.portrait-mark img{width:100%;height:100%;object-fit:cover;object-position:50% 32%;display:block}
 .bio-copy{max-width:580px}
 .lead{font:600 clamp(24px,2.8vw,38px)/1.22 var(--s);letter-spacing:-.03em;margin-top:0;color:#fff}
 .bio-copy p:not(.lead),.case-overview p:not(.lead){color:var(--muted)}
